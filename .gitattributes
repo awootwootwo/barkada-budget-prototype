@@ -1,0 +1,2 @@
+# Public package hashes describe exact bytes; never normalize these assets.
+public/** -text
