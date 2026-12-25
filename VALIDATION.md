@@ -1,5 +1,13 @@
 # APK website continuation — 2026-12-25
 
+## Publication update
+
+The Owner subsequently approved `awootwootwo/barkada-budget-prototype` as the repository target and explicitly requested public visibility. The repository is now public. Render service `srv-dcn2rikipgvc73b4gd90` is live at https://barkada-budget-prototype.onrender.com with automatic deployments, Blueprint auto-sync, and previews off. Deployment `dep-dcn2sacipgvc73b4ig1g` serves commit `ec689fbd7cbaf9ab1e4ae7db46d8361c461c070d`.
+
+The initial build correctly rejected Git-normalized line endings. Added `.gitattributes` with `public/** -text` and restored the two demo files' exact reviewed bytes. Independent reviewer `/root/publish_review` verified a fresh checkout and all eight live HTTPS assets against manifest sizes and hashes. The APK returns 5,051,153 bytes, the expected checksum, Android package MIME type and attachment filename. Eight private/configuration paths return 404. Unauthenticated GitHub repository access returns 200. No unrelated service was changed and no paid service or billing setting was added.
+
+Direct APK: https://barkada-budget-prototype.onrender.com/downloads/barkada-budget-0.1.0-test.apk . Browser access remains unavailable, so rendered desktop/mobile checks and Android device installation remain unverified. The preparation record below is historical and its former publication blockers are resolved by this update.
+
 Status: local preparation and independent implementation review complete. Public deployment and rendered desktop/mobile validation remain incomplete.
 
 ## Scope and assignments

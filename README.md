@@ -1,6 +1,6 @@
 # Barkada Budget static deployment package
 
-Status: prepared for Owner review; not uploaded or deployed by preparation.
+Status: published on Render on 2026-12-25. Website: https://barkada-budget-prototype.onrender.com . The repository is public at https://github.com/awootwootwo/barkada-budget-prototype by specific Owner approval. The APK remains a debug-signed, device-unverified test build.
 
 ## Local preview
 
@@ -10,7 +10,7 @@ To regenerate the package after source changes, run `node scripts/prepare-deploy
 
 ## Repository layout
 
-Upload **the contents of this deployment directory as the root of a dedicated repository**. Do not upload the enclosing Gwen 4 workspace. Intended private repository: `Ashby-Gwen/barkada-budget-prototype`, branch `main`.
+Upload **the contents of this deployment directory as the root of a dedicated repository**. Do not upload the enclosing Gwen 4 workspace. Approved public repository: `awootwootwo/barkada-budget-prototype`, branch `main`.
 
 `render.yaml` is JSON-formatted YAML. It assumes `verify.cjs`, `manifest.json`, and `public/` are at the repository root. Build command: `node verify.cjs`. Publish path: `./public`. No rootDir is needed for this layout. Do not reuse this configuration at the root of the full development workspace.
 
@@ -29,7 +29,7 @@ The APK is for testing and has not been installed on a test device. There is no 
 
 Run `node verify.cjs` from this directory. It checks the exact public allowlist, byte sizes, hashes, HTML links, warning labels, and static-only publish configuration. It does not call Render, establish billing eligibility, or validate a live HTTPS deployment.
 
-The proposed Render service is `barkada-budget-prototype`, static runtime, automatic deployments off, no custom domain, no paid compute, no database and no dependency installation. Render's default HTTPS hostname is assigned at creation and has not been reserved or verified.
+The Render service is `barkada-budget-prototype`, static runtime, automatic deployments off, no custom domain, no paid compute, no database and no dependency installation. Its assigned HTTPS hostname is `barkada-budget-prototype.onrender.com`.
 
 The `headers` settings are part of the Blueprint. Use the reviewed Blueprint or configure equivalent headers in the Dashboard; the simple MCP create_static_site tool cannot express all these header settings. Review any Render Blueprint plan before applying it. Disable automatic Blueprint sync as well as service auto-deploys.
 
