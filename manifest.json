@@ -1,0 +1,42 @@
+[
+  {
+    "path": "index.html",
+    "bytes": 6453,
+    "sha256": "28e79fd854509a0aa7ea515edf89063700dc2ad97c4d692dffe88b7e4840815b"
+  },
+  {
+    "path": "styles.css",
+    "bytes": 5547,
+    "sha256": "5cb6c89681babfac8c603b0a87a64964c74d653028c155ac886c9b8468a69fb4"
+  },
+  {
+    "path": "logo.png",
+    "bytes": 1930860,
+    "sha256": "e108c9c881eb9942d01bad0151e3c00f91311393efedbc4da489b6e56817fb56"
+  },
+  {
+    "path": "demo/index.html",
+    "bytes": 1471,
+    "sha256": "a8788a4e4f9553c3c20dfe20e097ce577cd179d4b1a615203cad2e0e63b1ed05"
+  },
+  {
+    "path": "demo/styles.css",
+    "bytes": 7402,
+    "sha256": "6f71d72b8e8c36de20b13eb542fea7a89e0df226a072df1b8376984ff49b1282"
+  },
+  {
+    "path": "demo/app.js",
+    "bytes": 8172,
+    "sha256": "cae8689ef81a6df9a223116e9c2269259306c7ad66cce0ae80cee465ca313733"
+  },
+  {
+    "path": "downloads/barkada-budget-0.1.0-test.apk",
+    "bytes": 5051153,
+    "sha256": "64f679a659e211d046ac9ea282a99b7e8b8a9cbf771d7bd3a2bdf76f1e445058"
+  },
+  {
+    "path": "downloads/SHA256SUMS.txt",
+    "bytes": 96,
+    "sha256": "7cc45677b24365d24192f0b361c1a2622c40da1fb53921bf356c4df0df2e0c2b"
+  }
+]

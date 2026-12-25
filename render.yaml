@@ -1,0 +1,20 @@
+{
+  "services": [{
+    "type": "web",
+    "runtime": "static",
+    "name": "barkada-budget-prototype",
+    "branch": "main",
+    "buildCommand": "node verify.cjs",
+    "staticPublishPath": "./public",
+    "autoDeployTrigger": "off",
+    "envVars": [{ "key": "SKIP_INSTALL_DEPS", "value": "true" }],
+    "headers": [
+      { "path": "/*", "name": "X-Content-Type-Options", "value": "nosniff" },
+      { "path": "/*", "name": "X-Frame-Options", "value": "DENY" },
+      { "path": "/*", "name": "Referrer-Policy", "value": "no-referrer" },
+      { "path": "/*", "name": "Cache-Control", "value": "no-cache" },
+      { "path": "/downloads/barkada-budget-0.1.0-test.apk", "name": "Content-Type", "value": "application/vnd.android.package-archive" },
+      { "path": "/downloads/barkada-budget-0.1.0-test.apk", "name": "Content-Disposition", "value": "attachment; filename=\"barkada-budget-0.1.0-test.apk\"" }
+    ]
+  }]
+}
