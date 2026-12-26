@@ -1,0 +1,12 @@
+{
+  "version": "0.2.1-test",
+  "versionCode": 3,
+  "package": "com.barkadabudget.prototype",
+  "bytes": 5042488,
+  "sha256": "493c9379bd6599f78ee5e50cc12489fdb335b3bf7975a1f6dacae721913d1e7f",
+  "certificateSha256": "8afa29155aa105a56af097fedc0489406dfeb3a44f386513660f96089ada88a2",
+  "minSdk": 26,
+  "targetSdk": 35,
+  "deviceTested": false,
+  "publicationStatus": "owner-approved"
+}

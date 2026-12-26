@@ -1,8 +1,8 @@
 [
   {
     "path": "index.html",
-    "bytes": 6453,
-    "sha256": "28e79fd854509a0aa7ea515edf89063700dc2ad97c4d692dffe88b7e4840815b"
+    "bytes": 6570,
+    "sha256": "6540d174dd361dfcb539bd39c6481721d658da898cc920d09079273b1b8f176a"
   },
   {
     "path": "styles.css",
@@ -16,18 +16,43 @@
   },
   {
     "path": "demo/index.html",
-    "bytes": 1471,
-    "sha256": "a8788a4e4f9553c3c20dfe20e097ce577cd179d4b1a615203cad2e0e63b1ed05"
+    "bytes": 1485,
+    "sha256": "a425ad0f1e84bd9888f44cbfa73ec5b99a736789f69e31e533d9ce062d82fd48"
   },
   {
     "path": "demo/styles.css",
-    "bytes": 7402,
-    "sha256": "6f71d72b8e8c36de20b13eb542fea7a89e0df226a072df1b8376984ff49b1282"
+    "bytes": 10215,
+    "sha256": "4ca790aa098f3cee80995619beeb67dfd703dbf48cb11d97256f8b767479b4f1"
+  },
+  {
+    "path": "demo/ledger.js",
+    "bytes": 8848,
+    "sha256": "f547e14383d7daba5adda2709388c39a4403f01a6cd0a5f3e1e65527e1581359"
+  },
+  {
+    "path": "demo/updates.js",
+    "bytes": 1422,
+    "sha256": "8e14f34abfa6b9fbe77836dd7bbfba52041209320c7952d2d2a2397684906e16"
   },
   {
     "path": "demo/app.js",
-    "bytes": 8172,
-    "sha256": "cae8689ef81a6df9a223116e9c2269259306c7ad66cce0ae80cee465ca313733"
+    "bytes": 19866,
+    "sha256": "95178538076dc970f43936b0af5b97672bab41cfd7ad0d0e1cc009086ab109d9"
+  },
+  {
+    "path": "release.json",
+    "bytes": 90,
+    "sha256": "bf5a804b5a67f6a3015955facf4a3624d5ffe409ab399e7c7e9a9c6705295147"
+  },
+  {
+    "path": "downloads/barkada-budget-0.2.0-test.apk",
+    "bytes": 5038741,
+    "sha256": "67632c6ba3e1baa4b576794b10b0c6ce8903cb968e845efff24ef2003ee57321"
+  },
+  {
+    "path": "downloads/barkada-budget-0.2.1-test.apk",
+    "bytes": 5042488,
+    "sha256": "493c9379bd6599f78ee5e50cc12489fdb335b3bf7975a1f6dacae721913d1e7f"
   },
   {
     "path": "downloads/barkada-budget-0.1.0-test.apk",
@@ -36,7 +61,7 @@
   },
   {
     "path": "downloads/SHA256SUMS.txt",
-    "bytes": 96,
-    "sha256": "7cc45677b24365d24192f0b361c1a2622c40da1fb53921bf356c4df0df2e0c2b"
+    "bytes": 288,
+    "sha256": "f2f99394a18bfb52c52ea2540fef8db88e4c634728de1b89ff7424d604d6528d"
   }
 ]

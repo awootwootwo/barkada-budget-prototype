@@ -1,1 +1,3 @@
+493c9379bd6599f78ee5e50cc12489fdb335b3bf7975a1f6dacae721913d1e7f  barkada-budget-0.2.1-test.apk
+67632c6ba3e1baa4b576794b10b0c6ce8903cb968e845efff24ef2003ee57321  barkada-budget-0.2.0-test.apk
 64f679a659e211d046ac9ea282a99b7e8b8a9cbf771d7bd3a2bdf76f1e445058  barkada-budget-0.1.0-test.apk

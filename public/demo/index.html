@@ -1,3 +1,18 @@
 ﻿<!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f3f3"><title>Barkada Budget — Phone Demo</title><link rel="icon" href="/logo.png"><link rel="stylesheet" href="styles.css"></head>
-<body><div class="phone-shell"><header class="switcher"><nav aria-label="Budget space"><a href="#personal">Personal</a><a href="#groups">Barkada</a></nav></header><main><div id="app"></div><footer>Synthetic data · Manual tracking<br>Changes reset on refresh. No real money moves.<br><button id="reset">Reset demo</button><a class="about-link" href="#opening">About Barkada Budget</a></footer></main><nav class="bottom-nav" aria-label="Main navigation"><a href="#personal" aria-label="Personal overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9v2h-3v9h-5v-7h-4v7H5v-9H2z"/></svg><span>Home</span></a><a class="add-action" href="#abuno" aria-label="Record a repayment"><span aria-hidden="true">+</span><small>Repayments</small></a><a href="#abuno" aria-label="Abuno tracker and receipts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v5h5M4.5 9a8 8 0 1 1 .5 7M12 7v5l4 2" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Abuno</span></a></nav></div><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#FFFFFF"><title>Barkada Budget</title><link rel="icon" href="/logo.png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="phone-shell">
+<header class="switcher"><nav aria-label="Budget space"><a href="#personal">Personal</a><a href="#groups">Barkada</a></nav></header>
+<main><div id="app"></div><footer id="footer-note"></footer></main>
+<nav class="bottom-nav" aria-label="Main navigation">
+<a href="#personal" aria-label="Personal home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 12 2l10 9v2h-3v9h-5v-7h-4v7H5v-9H2z"/></svg><span>Home</span></a>
+<button id="quick-add" class="add-action" aria-label="Add expense or money received" aria-haspopup="dialog"><span aria-hidden="true">+</span></button>
+<a href="#activity" aria-label="Personal activity"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zm3 4v2h8V7zm0 4v2h8v-2zm0 4v2h5v-2z"/></svg><span>Activity</span></a>
+</nav></div>
+<div id="sheet-overlay" class="sheet-overlay" hidden><section id="sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1"></section></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="ledger.js"></script><script src="updates.js"></script><script src="app.js"></script>
+</body></html>

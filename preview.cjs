@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 require('./verify.cjs');
 const files = new Set(require('./manifest.json').map(item => item.path));
-const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.txt': 'text/plain; charset=utf-8', '.apk': 'application/vnd.android.package-archive' };
+const types = { '.json': 'application/json; charset=utf-8', '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.txt': 'text/plain; charset=utf-8', '.apk': 'application/vnd.android.package-archive' };
 const server = http.createServer((req, res) => {
   let name;
   try { name = new URL(req.url, 'http://localhost').pathname.slice(1); }
@@ -16,7 +16,7 @@ const server = http.createServer((req, res) => {
   fs.readFile(path.join(__dirname, 'public', name), (error, data) => {
     if (error) { res.writeHead(503); res.end('Preview unavailable'); return; }
     const headers = { 'Content-Type': types[path.extname(name)], 'Content-Length': data.length, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' };
-    if (name.endsWith('.apk')) headers['Content-Disposition'] = 'attachment; filename="barkada-budget-0.1.0-test.apk"';
+    if (name.endsWith('.apk')) headers['Content-Disposition'] = 'attachment; filename="' + path.basename(name) + '"';
     res.writeHead(200, headers);
     res.end(req.method === 'HEAD' ? undefined : data);
   });
